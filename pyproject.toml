@@ -12,11 +12,11 @@ default-groups = ["dev"]
 # Needed by CI and the git hooks whichever stack you use.
 dev = [
     "fair-esm==2.0.0",
-    "faiss-cpu==1.14.3",
+    "faiss-cpu==1.16.1",
     "numpy",
     "ruff",
     "scipy",
-    "torch>=2.0"
+    "torch>=2.16.0"
 ]
 
 [tool.ruff]
